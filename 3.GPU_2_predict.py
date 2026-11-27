@@ -3,7 +3,7 @@ import sys
 import argparse
 import subprocess
 
-parser = argparse.ArgumentParser(description='PhaProtFunc-ESM (GPU_2)')
+parser = argparse.ArgumentParser(description='ESM-PPA (GPU_2)')
 parser.add_argument('-o', '--output', help='Path to output directory', default=f'{os.getcwd()}/result')
 parser.add_argument('-g', '--gpu_id', help='Give the IDs of GPUs you want to use [For example:"-g 0,1"], if not provided, cpu will be used', default=None)
 parser.add_argument('-b', '--batch_size', type=int, help='Define the batch size used in the prediction', default=2)

@@ -1,4 +1,4 @@
-# PhaProtFunc-ESM (Phage protein annotation with a pretrained protein language model and an MLP neural network) #
+# ESM-PPA (Phage protein annotation based on ESM-2) #
  
 ## Description ##
 
@@ -20,13 +20,13 @@ Two steps of annotation (Both the tradtional alignment and the AI-based predicti
 
 ### Step 1: prepare the environment ###
 
-(1) Download the PhaProtFunc-ESM software from github
+(1) Download the ESM-PPA software from github
 
-`git clone https://github.com/li-bw18/PhaProtFunc-ESM.git`
+`git clone https://github.com/li-bw18/ESM-PPA.git`
 
-(2) Go to the directory of PhaProtFunc-ESM
+(2) Go to the directory of ESM-PPA
 
-`cd PhaProtFunc-ESM` (for example)
+`cd ESM-PPA` (for example)
 
 (3) Create a new conda environment 
 
@@ -54,7 +54,7 @@ e. blastp: `conda install -c bioconda blast`
 
 ### Step 2: download the trained model ###
 
-(1) Download the model (The working path is still 'PhaProtFunc-ESM')
+(1) Download the model (The working path is still 'ESM-PPA')
 
 `wget -c https://zenodo.org/records/12797951/files/model.tar.gz`
 

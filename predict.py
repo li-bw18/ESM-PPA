@@ -4,7 +4,7 @@ import argparse
 import utils
 import subprocess
 
-parser = argparse.ArgumentParser(description='PhaProtFunc-ESM')
+parser = argparse.ArgumentParser(description='ESM-PPA')
 parser.add_argument('input', help='Path to the input fasta file')
 parser.add_argument('-o', '--output', help='Path to output directory', default=f'{os.getcwd()}/result')
 parser.add_argument('-g', '--gpu_id', help='Give the IDs of GPUs you want to use [For example:"-g 0,1"], if not provided, cpu will be used', default=None)

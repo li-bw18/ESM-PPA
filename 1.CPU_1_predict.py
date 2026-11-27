@@ -4,7 +4,7 @@ import argparse
 import utils
 import subprocess
 
-parser = argparse.ArgumentParser(description='PhaProtFunc-ESM (CPU_1)')
+parser = argparse.ArgumentParser(description='ESM-PPA (CPU_1)')
 parser.add_argument('input', help='Path to the input fasta file')
 parser.add_argument('-o', '--output', help='Path to output directory', default=f'{os.getcwd()}/result')
 parser.add_argument('-t', '--threads', type=int, help='Define the number of threads to use during blastp', default=1)
